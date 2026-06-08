@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async/Await</title>
+</head>
+
+<body>
+
+    <script>
+
+          async function getdata() {
+              return new Promise((resolve, reject) => {
+                  setTimeout(() => {
+                      resolve(455)
+                  }, 5000)
+              })
+          }
+
+//        async function getdata() {
+//            let x = await fetch('https://jsonplaceholder.typicode.com/todos/1')
+//            let data = await x.json() // json , text you can choose to use 
+//            console.log(data)
+//        }
+
+        async function main() {
+
+            console.log("Loading module")
+
+            console.log("Do something else")
+
+            console.log("Waiting data...")
+
+            let data = await getdata()  // await is use only async function is mainlly use await is waiting and after print next line 
+                                        // without await is no wait for print all after function 
+            console.log(data)
+            console.log("After wait...")
+
+        }
+
+        main()
+
+        //        let data = getdata()
+        //        console.log(data)
+        //        data.then((v)=>{
+        //            console.log("Process data")
+        //        })
+
+    </script>
+
+</body>
+
+</html>

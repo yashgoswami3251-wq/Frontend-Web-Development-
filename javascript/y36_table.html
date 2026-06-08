@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        async function table(){
+            return new Promise ((resolve,rejected)=>{
+                setTimeout(()=>{
+                    resolve()
+                },500)
+            })
+        }
+    
+        async function main(){
+            for(i=1; i<=10; i++){
+                let y = await table()
+                console.log(3 , i ,  3 * i)
+            }
+        }
+        main()
+        
+    </script>
+</body>
+</html>

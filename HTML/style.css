@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(244, 239, 239);
+    color: rgb(9, 9, 9);
+
+    td{
+        border: 2px solid black;
+    }
+
+    p{
+       color: aqua;
+    }
+
+    a{
+        background-color: rgb(26, 24, 22);
+    }
+
+    .red{
+        color: brown;
+    }
+
+    .bg-yellow{
+        background-color: aqua;
+    }
+    
+    header{
+        background-color: rgb(51, 108, 81);
+    }
+
+}

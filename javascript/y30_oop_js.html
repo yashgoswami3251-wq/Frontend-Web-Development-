@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        //        let obj = {
+        //            a : 2,
+        //            b: "yash"
+        //        }
+
+        //        console.log(obj)
+        //
+        //       let animal = {
+        //            eats:true,
+        //        }
+        //        let rabbit = {
+        //            jumps:true,
+        //        }
+
+        // rabbit.__proto__ = animal; // sets rabbit .[[prototype]] = animal
+
+        class animal{
+            constructor(name){
+                this.name = name
+                console.log("Object is created...");
+            }
+            jumps(){
+                console.log("welldone jump bro");
+            }
+            eat(){
+                console.log("This food is very testy");
+            }
+        }
+
+        class lion extends animal{
+            constructor(name){
+                super(name)
+                this.name = name
+                console.log("Object is creates lion");
+            }
+
+            eat(){
+                super.eat()              // this is used to access super class methods 
+                console.log("Lion eating");
+            }
+        }
+
+        let a = new animal("yashgiri")
+        console.log(a)
+
+        let l = new lion("shera")
+        console.log(l)
+
+    </script>
+</body>
+
+</html>

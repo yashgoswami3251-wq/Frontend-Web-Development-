@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .red{
+            color: rgb(5, 242, 33);
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="box" style="display: flex;" data-createdby="yash">Hey i am yash</div>
+        <div class="box">Hey i am yash</div>
+    </div>
+
+    <script>  // insert element using javascript 
+
+            let div = document.createElement("div");
+            div.innerHTML = "I have been inserted <b> by yash </b>"
+            div.setAttribute("class", "created");
+            document.querySelector(".container").append(div)
+     //   document.querySelector(".container").before(div)
+     //   document.querySelector(".container").after(div)
+
+
+    let cont = document.querySelector(".container")
+    cont.insertAdjacentHTML("afterend", "<b> I am under the water. Please help me  here too much raining..... </b>") // use afterbegin,afterend,beforebegin.beforeend
+    
+    </script>
+
+</body>
+</html>

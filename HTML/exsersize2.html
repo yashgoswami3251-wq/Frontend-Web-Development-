@@ -1,0 +1,140 @@
+<html>
+
+<head>
+    <style>
+
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        :root {
+            --background-color: rgb(254, 254, 254);
+            --text-color: rgb(255, 255, 255);
+            --nav-color: rgb(5, 95, 126);
+        }
+
+        header{
+            top: 0;
+            position: sticky;
+        }
+
+        body {
+            background-color: var(--background-color);
+        }
+
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        nav {
+            background-color: var(--nav-color);
+            padding: 12px 0;
+            /*position: fixed;*/
+        }
+
+        ul li {
+            list-style: none;
+            display: inline;
+            padding: 23px;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: var(--text-color);
+        }
+
+        /* FLEX-BOX */
+
+        .box {
+            padding: 20px;
+            margin: 10px;
+            display: flex;
+            justify-content: center;
+            border: 2px solid black;
+            align-items: center;
+            flex-direction: row;
+            /* --> column , column reverse , row , row reverse*/
+            background-color: rgb(183, 112, 249);
+
+        }
+
+        .box1 {
+            padding: 150px;
+            margin: 100px;
+            height: 250px;
+            width: 150px;
+            border: 2px solid black;
+            background-color: aqua;
+        }
+
+        .box2 {
+            padding: 150px;
+            margin: 100px;
+            height: 250px;
+            width: 150px;
+            border: 2px solid black;
+            background-color: aquamarine;
+        }
+
+        .wel{
+            padding: 10px;
+            height: 10px;
+            margin: 50px;
+            border: 2px solid black;
+            text-align: center;
+            text-decoration: wavy;
+            color: rgb(10, 10, 10);
+        }
+        .orange-box{
+            height: 32px;
+            width: 32px;
+            position: fixed;
+            bottom: 12px;
+            right: 23px;
+            border-radius: 60px;
+            background-color: rgb(10, 10, 10);
+        }
+
+        footer{
+            background-color: rgb(246, 110, 76);
+            height: 50px
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <nav>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Detail</a></li>
+                    <li><a href="">Contact</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="box">
+        <div class="box1"></div>
+        <div class="box2"></div>
+    </div>
+
+    </header>
+
+        <div class="wel">WELCOME</div>
+
+        <div class="orange-box"></div>
+
+    <footer>
+
+    </footer>    
+
+</body>
+
+</html>

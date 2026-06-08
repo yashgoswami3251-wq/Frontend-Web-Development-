@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+
+        async function first() {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    resolve("Reading your files...")
+                }, 2000)
+            })
+        }
+
+        async function second(){
+            return new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Password files detected...")
+                },2000)
+            })
+        }
+
+        async function third(){
+            return new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Sending all passwords and personal files to server...")
+                },2000)
+            })
+        }
+
+        async function four(){
+            return new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Cleaning up...")
+                },2000)
+            })
+        }
+
+        async function main(){
+            console.log("Initializing hacking...")
+            let x = await first()
+            console.log(x)
+            let y = await second()
+            console.log(y)
+            let z = await third()
+            console.log(z)
+            let a = await four()
+            console.log(a)
+        }
+        main()
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,506 @@
+<html>
+
+<head>
+    <title> EXSESIZE:</title>
+    <style>
+        body {
+            background-color: beige;
+        }
+
+
+        :root {
+            --color: rgb(15, 14, 14);
+            --ccolor: rgb(101, 235, 197);
+            --scolor: rgb(114, 236, 84);
+            --sscolor: rgb(85, 6, 56);
+        }
+
+        div p:nth-child(1) {
+            color: red;
+            background-color: rgb(6, 111, 102);
+        }
+
+        div p:nth-child(2) {
+            color: rgb(14, 14, 14);
+            background-color: rgb(42, 134, 134);
+            font-size: medium;
+        }
+
+        div p:nth-child(3) {
+            color: blueviolet;
+            background-color: aquamarine;
+            font-size: medium;
+        }
+
+        div p:nth-child(4) {
+            color: aliceblue;
+            background-color: darkgray;
+            font-size: medium;
+        }
+
+        nav ul li {
+            /* list-style: devanagari;*/
+            /* list styling */
+            /* background-color: yellowgreen;*/
+            /* list-style-position: inside;*/
+            /* border: 2px solid black;*/
+            /* display: inline;*/
+            /* padding: 20px;*/
+        }
+
+        .card {
+            border: 3px solid black;
+            background-color: rgb(245, 246, 246);
+            width: 320px;
+            padding: 5px;
+        }
+
+        .card p {
+            height: 120px;
+            width: 310px;
+            overflow: auto;
+        }
+
+        .button {
+            text-align: center;
+        }
+
+        .button button {
+            padding: 3px;
+            background-color: rgb(159, 253, 247);
+            cursor: pointer;
+            /* cursor pointer is useful hand click */
+        }
+
+        .button button:hover {
+            background-color: azure;
+            color: aquamarine;
+        }
+
+        .logo {}
+
+        .logo img {
+            width: 230px;
+            height: 100px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            border: 2px solid black;
+            background-color: darkgrey;
+            margin: 3px;
+            padding: 3px;
+        }
+
+        .right ul {
+            display: flex;
+            gap: 310;
+            cursor: pointer;
+        }
+
+        .right ul li {
+            list-style: none;
+        }
+
+        ::selection {
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .boxed {
+            height: 350px;
+            width: 500px;
+            border: 2px solid black;
+            display: grid;
+            grid-template-columns: 120px 100px 200px;
+            justify-content: center;
+            background-color: rgb(135, 252, 252);
+        }
+
+        .boxed :nth-child(1) {
+            padding: 5px;
+            margin: 10px;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .boxed :nth-child(2) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .boxed :nth-child(3) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .boxed :nth-child(4) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .boxed :nth-child(5) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .boxed :nth-child(6) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .boxed :nth-child(7) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: aliceblue;
+        }
+
+        .boxed :nth-child(8) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .boxed :nth-child(9) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .boxed :nth-child(10) {
+            padding: 5px;
+            margin: 10;
+            height: 50px;
+            width: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+            background-color: azure;
+        }
+
+        .first {
+            display: flex;
+            background-color: rgb(252, 253, 253);
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 23px;
+            margin: 40px;
+            gap: 35px;
+            font-family: sans-serif;
+        }
+
+        .first span {
+            font-size: 40px;
+        }
+
+        .first div {
+            font-size: 23px;
+            width: 38vw;
+            text-align: center;
+        }
+
+        .button {
+            background-color: aqua;
+            padding: 14px 16px;
+            color: white;
+            border: none;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background-color: aqua;
+            padding: 14px 16px;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .second {
+            margin: auto;
+            max-width: 60vw;
+        }
+
+        .green {
+            background-color: green;
+        }
+
+        .item {
+            padding: 23px;
+            background-color: rgb(206, 208, 208);
+            border-radius: 12px;
+            width: 275px;
+        }
+
+        .item-lang {
+            font-weight: 700;
+            text-align: center;
+            padding-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+        }
+
+        @media screen and (max-width: 1145px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        .anm {
+            margin: 10px 20px;
+            height: 400px;
+            width: 500px;
+            background-color: darkgrey;
+            border: 2px solid black;
+            bottom: 0;
+            left: 0;
+        }
+
+        .circle {
+            position: relative;
+            margin: 10px 20px;
+            height: 80px;
+            width: 90px;
+            border-radius: 200px;
+            background-color: rgb(18, 19, 19);
+            animation: animateX 3s linear infinite, animateY 1s ease-out alternate; 
+        }
+
+        @keyframes animateX{
+            from {
+                left: 0;
+            }
+            to {
+                left: 100%;
+            }
+        }
+        @keyframes animateY{
+            from{
+                right: 0;
+            }
+            to{
+                right: 100%;
+            }
+        }
+
+    </style>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src=https://www.ultraedit.com/wp-content/uploads/2023/01/Frame-1-2.png alt="">
+            </div>
+            <div class="right">
+                <ul>
+                    <li>Product</li>
+                    <li>Pricing</li>
+                    <li>Resources</li>
+                    <li>About us</li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <div>
+
+        <br>
+
+        <nav>
+            <ul>
+                <li>one</li>
+                <li>two</li>
+                <li>three</li>
+            </ul>
+        </nav>
+
+        <br>
+        <br>
+        <br>
+        <br>
+
+
+        <div class="card">
+            <div class="img">
+                <img src="C:\Users\YASHGIRI GOSWAMI\OneDrive\Documents - Copy\Pictures\nature.jpg" alt="" srcset="">
+            </div>
+
+            <div class="capsules">
+                <span style="border-radius: 3px solid black;">Nature</span>
+                <span style="border-radius: 2px solid black;">Lake</span>
+            </div>
+
+            <h1> Lago di Brais </h1>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis pariatur vitae impedit vero iusto, ab
+                excepturi odio recusandae mollitia et fugit a saepe nam natus, eum tempore! Mollitia ut non placeat qui
+                nisi blanditiis, consequatur nulla provident, totam facere doloremque nam odio nostrum officia rerum
+                ipsum iusto similique! Assumenda debitis vero deleniti rem expedita beatae libero, voluptatibus
+                molestias! Rerum commodi accusamus quos possimus sunt alias tempore accusantium! Laboriosam maxime rerum
+                aliquid enim, dignissimos temporibus minima earum, quibusdam natus quae non iste aspernatur sit totam
+                placeat numquam aut, ratione alias voluptatibus culpa impedit. Quos rerum laborum ducimus? Illo dicta
+                perferendis sit et id ut pariatur deleniti saepe odit cumque atque repellat esse eligendi aliquam
+                explicabo, natus necessitatibus exercitationem optio sed ea laudantium dolore totam expedita? Fugit quia
+                inventore est deleniti incidunt ab vero alias nisi eos, nam accusamus, amet commodi ipsam dicta iusto
+                quis aut eum. Tenetur fugiat odit debitis qui nulla, dignissimos doloribus aliquid earum maiores vero
+                labore dolore eos quibusdam est consequatur? Minus aut veniam ad fuga adipisci! At autem ipsam quos modi
+                voluptas aliquid ullam ipsa dolore dolor sit. Facilis commodi corrupti reprehenderit dolorem voluptates
+                quos odio ipsa nam consequuntur ut, vel repudiandae soluta dignissimos assumenda quaerat recusandae
+                alias aliquid ipsum. Laudantium, corrupti voluptate quia amet illo rerum, nulla modi nam molestiae
+                accusamus quasi laboriosam maxime incidunt. Dolorem placeat omnis error ut, delectus dolorum in id
+                aperiam, atque veniam et. Corporis voluptatum saepe obcaecati eos animi quam vero soluta quisquam nulla
+                maxime voluptatibus inventore totam numquam, voluptatem porro optio natus cum iure enim necessitatibus.
+                Enim non delectus est dolore sapiente necessitatibus, nisi vitae quas autem et dignissimos officiis esse
+                rem distinctio voluptate aliquid quae corporis quidem rerum consectetur similique labore id quo! Nobis,
+                totam dignissimos. Cum dignissimos dicta optio dolorum id facere esse, perspiciatis, explicabo alias
+                maiores animi excepturi aperiam doloribus tempore reprehenderit eveniet delectus accusantium autem nulla
+                perferendis harum quis facilis? Ullam, debitis ex non enim porro officia optio odit sapiente temporibus
+                illum dignissimos ratione repudiandae maxime laborum corporis obcaecati facilis quo totam culpa sed
+                earum. Tempora dicta fuga deleniti obcaecati sapiente eius aut repellendus eum dignissimos. Pariatur
+                sint, odio assumenda itaque porro distinctio nemo repudiandae doloremque atque veritatis incidunt quod
+                dolor quasi dolorum. Earum, commodi autem molestiae, natus perspiciatis, itaque nesciunt possimus quia
+                iure dignissimos facilis reprehenderit aliquid maxime iste ipsa. Sequi excepturi assumenda voluptatibus
+                explicabo ipsam quibusdam, dicta voluptates inventore modi, autem ipsa atque qui repellendus porro
+                maiores odio reiciendis velit quis voluptate, iure facilis laboriosam obcaecati consequuntur enim? Enim
+                vel animi, qui quam eveniet at, recusandae laborum quasi id officia minus ut totam dicta neque iste
+                molestias?</p>
+
+
+            <div class="button">
+                <button>SUBMIT</button>
+            </div>
+
+        </div>
+
+        <main>
+            <section class="first">
+
+                <span> Download <b>ULTRAEDIT</b> For windows Reviews </span>
+
+                <div class="content">Download ultraedit before you by it! This is Download includes the full windows
+                    version
+                    of the text editor </div>
+                <div class="button">
+                    <button> DOWNLOAD MAC OR LINUX VERSION </button>
+                </div>
+
+            </section>
+        </main>
+
+        <section class="second">
+            <div class="grid">
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+                <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn blue">Download 32-bit</button>
+                    <button class="btn green">Download 64-bit</button>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="anm">
+            <div class="circle"></div>
+        </div>
+
+
+
+</body>
+</head>
+
+</html>

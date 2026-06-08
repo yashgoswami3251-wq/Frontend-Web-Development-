@@ -1,0 +1,535 @@
+<html>
+<head>
+    <style>
+
+        :root {
+            /* Variable in css --> can hold value and color or etc.. */
+            --color: rgb(135, 233, 249);
+            --seccolor: rgb(85, 50, 6);
+        }
+
+        .variable li:first-child {
+            background-color: var(--seccolor);
+        }
+
+        .variable li:nth-child(2) {
+            background-color: var(--color);
+        }
+
+        .variable li:nth-child(3) {
+            --color: rgb(228, 114, 245);
+            background-color: var(--color);
+        }
+
+        @media only screen and (min-width: 100px) {
+            .media {
+                background-color: darksalmon;
+            }
+        }
+
+        .float {
+            border: 2px solid black;
+            display: flow-root
+            /* Auto set img is overflow to underflow */
+        }
+
+        .float img {
+            float: left;
+            /* you can set img left or right */
+            padding: 0px;
+        }
+
+        .float :nth-child(3) {
+            background-color: antiquewhite;
+            clear: both;
+            /* left , right , both */
+        }
+
+        .box {
+            border: 2px solid black;
+            height: 133px;
+            width: 40vw;
+            padding: 3px;
+            padding: 3px;
+            text-align: center;
+        }
+
+        .box1 {
+            background-color: darkkhaki;
+            position: relative;
+            top: 30px;
+            left: 500px;
+            /*position:sticky;*/
+        }
+
+        .box2 {
+            background-color: darkcyan;
+            position: relative;
+            top: 30px;
+            left: 23px;
+        }
+
+        .box3 {
+            background-color: gold;
+            position: relative;
+            top: 30px;
+            left: 500px;
+        }
+
+        .box4 {
+            background-color: darkslategrey;
+            /* position: fixed;  /* position fixed box you scroll */
+            left: 80px;
+        }
+
+        .parent {
+            padding: 43px;
+            margin: 33px;
+            border: 5px solid purple;
+        }
+
+        /* extra selectors */
+
+        .selectors * {
+            border: 2px solid black;
+        }
+
+        .box10:first-child {
+            background-color: rgb(240, 110, 235);
+        }
+
+        /*
+        .box11::first-line {
+            color: chocolate;
+                                    /*it's called first line change color                                 
+        }
+        */
+
+        /*
+        [data-color="primary"]{
+            margin: 10px;
+        }
+        */
+
+        .box10:nth-child(even) {
+            background-color: darkslategray;
+        }
+
+        .box10:nth-last-child(2) {
+            background-color: bisque;
+        }
+
+        .box10::first-letter{
+            color: cadetblue;
+            font-size: 20px;
+        }
+
+        ::selection {
+            background-color: darkcyan;
+            color: aliceblue;
+        }
+
+        input::placeholder {
+            background-color: rgb(250, 250, 250);
+            color: rgb(98, 96, 96);
+        }
+
+        /* FLEX-BOX */
+
+        .flex {
+            padding: 20px;
+            margin: 10px;
+            display: flex;
+            justify-content: center;
+            border: 2px solid black;
+            align-items: center;
+            flex-direction: row;
+            flex-wrap: wrap;      /* this is use to new line after finish one line */
+            gap: 20px 30px;       /* gap: 20px 30px --> 20px is row-gap , 30px is  column-gap */
+        }
+
+        .yash {
+            padding: 15px;
+            /*margin: 10px;*/
+            height: 25px;
+            width: 15px;
+            border: 2px solid black;
+            background-color: aqua;
+        }
+
+        /* Grid */
+
+        .grid {
+            border: 2px solid black;
+            display: grid;
+            grid-template-columns: 120px 100px;
+            /* one column 120px and second column 100px*/
+            grid-template-rows: 100px 100px 100px;
+            justify-items: center;
+        }
+
+        .item {
+            border: 2px solid rgb(11, 11, 11);
+            height: 23px;
+            width: 20px;
+        }
+
+        .item-3 {
+            grid-row: 1/2;
+            grid-column: 1/2;
+        }
+
+        /* Grid 2*/
+
+        .grid2 {
+            border: 2px solid rgb(14, 13, 13);
+            display: grid;
+            grid-template-areas: "nav nav nav"
+                                 "side article article"
+                                 "footer footer footer";
+        }
+
+        .items {
+            border: 2px solid rgb(248, 29, 5);
+            height: 50px;
+        }
+
+        .item-6 {
+            grid-area: nav;
+        }
+
+        .item-7 {
+            grid-area: side;
+        }
+
+        .item-8 {
+            grid-area: article;
+        }
+
+        .item-9 {
+            grid-area: footer;
+        }
+
+        .item-10 {}
+
+        /* TRANSFORM PROPERTY */
+
+        .boxes {
+            height: 85px;
+            width: 80px;
+            color: bisque;
+            border: 2px solid black;
+            background-color: blue;
+            /* transform: rotate(35deg);  */
+            /* transform:rotate3d(45deg); */
+            /* transform: rotateX(40deg); */
+            /* transform: rotateY(40deg); */
+            /* transform: skew(34deg);    */
+            transform: translatex(43%) skewX(40deg) translateX(45%);
+            /* x,y */
+            align-items: center;
+        }
+
+        .translate-y {
+            height: 85px;
+            width: 80px;
+            border: 2px solid black;
+            background-color: aqua;
+            transform: rotatey(50deg);
+        }
+
+        .container {
+            height: 50vh;
+            width: 202vh;
+            border: 2px solid black;
+        }
+
+        /* TRANSITION PROPERTY*/
+
+        .transition {
+            height: 250px;
+            width: 300px;
+
+            background-color: aquamarine;
+        }
+
+        .box {
+            margin: 5px;
+            height: 40px;
+            width: 50px;
+            border: 2px solid black;
+            background-color: brown;
+            transition-property: transform;
+            transition-duration: 3s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 1s;
+
+            /* All in one = transition-property: all 3s ease-in-out 1s; */
+        }
+
+        .translate {
+            transform: translateX(10vw) translatey(10vw);
+            background-color: rgb(0, 255, 102);
+        }
+
+        /* ...ANIMATION...-> @keyframes ___{ form { } to{ }} */
+
+        .animation {
+            height: 400px;
+            width: 400px;
+            background-color: coral;
+        }
+        .yash {
+            color: white;
+            height: 30px;
+            width: 80px;
+            background-color: aqua;
+            border: 2px solid black;
+            animation: yashkaanimation;
+            animation-duration: 1s;        /* take it time complate one animation*/
+            animation-iteration-count: 1;  /* how much time you repeat animation*/
+            animation-delay: 1s;
+
+            /* short form to use animation -->  animation: name duration timing-function delay iteration-count direction fill-mode;  */
+        }
+        .jay {
+            color: white;
+            height: 60px;
+            width: 100px;
+            background-color: rgb(250, 13, 13);
+            border: 2px solid black;
+            animation: yashkaanimation;
+            animation-duration: 1s;
+            animation-iteration-count: 1;
+            animation-delay: 2s;
+
+            animation: yashkaanimation 1 ease-in-out 2s 1;
+        }
+        .kishan {
+            color: white;
+            height: 60px;
+            width: 100px;
+            background-color: rgb(87, 255, 35);
+            border: 2px solid black;
+            animation: yashkaanimation;
+            animation-duration: 1s;
+            animation-iteration-count: 1;
+            animation-delay: 3s;
+        }
+        .viru {
+            color: white;
+            height: 60px;
+            width: 100px;
+            background-color: rgb(64, 86, 255);
+            border: 2px solid black;
+            animation: yashkaanimation;
+            animation-duration: 1s;
+            animation-iteration-count: 1;
+            animation-delay: 4s;
+        }
+
+        @keyframes yashkaanimation {
+            /* yashkaanimation you can anything take it it's like variable */
+            from {
+                background-color: rgb(255, 255, 255);
+            }
+            to {
+                background-color: rgb(11, 11, 11);
+                transform: translateX(500px);
+            }
+        }
+
+        /* object-fit */
+
+        .object{
+            margin: 3px 5px;
+            height: 450px;
+            width: 500px;
+            background-color: azure;
+            border: 2px solid black;
+            /*background-image: url(https://tse2.mm.bing.net/th/id/OIP.XmXhTjWTSBl9BVK4l3ByaAHaHa?pid=Api&P=0&h=180);*/ /* you can set image do copy anyone */
+        }
+
+        /* Object fit :- */
+
+        .fit img{
+            height: 450px;
+            width: 500px;
+            object-fit: cover;
+           /* object-fit: contain; */            /*--> it's work img set in box */
+           /* object-position: bottom right;*/   /* --> you can set img which position you see*/
+        }
+
+        /* Filter :- */
+
+        .img-1{
+           /* filter: blur(1px);*/
+        }
+        .img-2{
+            filter: brightness(3);
+        }
+        .img-3{
+            filter: grayscale(100);    /* set img to black and white */
+        }
+
+    </style>
+<body>
+
+    <div class="parent">
+
+        <div class="box box1">BOX:1</div>
+        <div class="box box2">BOX:2</div>
+        <div class="box box3">BOX:3</div>
+        <div class="box box4">BOX:4</div>
+        
+    </div>
+
+    <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, delectus suscipit dignissimos quisquam
+        hic provident numquam officiis sit sunt et? Odio ea quod impedit temporibus et sunt, libero nihil corporis, iure
+        animi soluta, id repellendus quibusdam. Hic porro praesentium dolor ullam harum modi quae molestiae eaque,
+        commodi ducimus officia nesciunt libero voluptate distinctio saepe quisquam nisi in quidem laudantium ratione
+        fuga vitae laborum inventore. Magni beatae, architecto aut ipsum aspernatur itaque cum facilis sint dicta quas
+    </div>
+
+    <div class="variable">
+        <ul>
+            <li>yash</li>
+            <li>hello</li>
+            <li>contact</li>
+        </ul>
+    </div>
+
+    <div class="media">box 1</div>
+
+    <br>
+
+    <h3>clear & float </h3>
+
+    <div class="float">
+        <div class="img">
+            <img src="https://sp.yimg.com/ib/th/id/OIP.fywdTGEe3JjxjAjBDjv2zAHaE8?pid=Api&w=148&h=148&c=7&dpr=2&rs=1"
+                height="120" width="130px">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est autem nam consequuntur a consequatur
+                quibusdam repellendus atque repellat necessitatibus ipsum quas et asperiores fugit, libero incidunt
+                dignissimos veritatis sed. Tempore voluptas laborum fugit aperiam aliquid quaerat exercitationem totam
+                quod excepturi!</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ut dolore nisi explicabo est, reprehenderit
+                distinctio nemo eum voluptatum harum, rem fuga temporibus vitae officiis veniam et accusantium error
+                quia qui. Dolor in sequi amet blanditiis qui accusantium itaque velit sunt deleniti iure? Error natus,
+                provident officiis odio, nostrum facere optio ad consequatur, repellendus nemo delectus blanditiis unde
+                tempora aperiam perspiciatis deleniti aliquam officia? Doloremque exercitationem maxime minima minus,
+                culpa, beatae nemo dicta temporibus nulla in asperiores id architecto earum sint debitis incidunt
+                dolorem perferendis voluptas explicabo numquam? Corrupti officiis ad dolor esse, voluptas aliquid
+                consectetur atque quos nesciunt, assumenda accusantium unde facere dolorum dicta totam vel, explicabo
+                error eligendi architecto obcaecati impedit praesentium. Quis perferendis possimus excepturi,
+                dignissimos earum ipsa sunt fugiat alias cupiditate nisi voluptatibus placeat nihil doloremque corrupti.
+            </p>
+            <li>card 3</li>
+        </div>
+    </div>
+
+
+    <div class="selectors">
+        <div data-color="primary" class="box10">i am first box </div>
+        <div class="box10">i am a second box</div>
+        <div class="box10">i am a third box</div>
+        <div class="box10">i am a forth box</div>
+
+        <input type="text" placeholder="Enter your name here">
+    </div>
+
+    <div class="flex">
+        <div class="yash">1</div>
+        <div class="yash">2</div>
+        <div class="yash">3</div>
+        <div class="yash">4</div>
+        <div class="yash">5</div>
+        <div class="yash">6</div>
+        <div class="yash">7</div>
+        <div class="yash">8</div>
+        <div class="yash">9</div>
+        <div class="yash">10</div>
+        <div class="yash">11</div>
+        <div class="yash">12</div>
+        <div class="yash">13</div>
+        <div class="yash">14</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+        <div class="yash">Yash</div>
+    </div>
+
+    <div class="grid">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item item-3">4</div>
+        <div class="item">5</div>
+    </div>
+
+    <div class="grid2">
+        <div class="items item-6">6</div>
+        <div class="items item-7">7</div>
+        <div class="items item-8">8</div>
+        <div class="items item-9">9</div>
+        <div class="items item-10">10</div>
+    </div>
+
+    <br>
+
+    <div class="container">
+        <div class="boxes">box</div>
+        <div class="translate-y">translate-y</div>
+    </div>
+
+    <br>
+    <div class="transition">
+        <div class="box translate"></div>
+    </div>
+
+    <br>
+
+    <div class="animation">
+        <div style="text-align: center; color: white"> .. THIS IS ANIMATION ..</div>
+        <br>
+        <div class="yash">1</div>
+        <br>
+        <div class="jay">2</div>
+        <br>
+        <div class="kishan">3</div>
+        <br>
+        <div class="viru">4</div>
+    </div>
+
+    <div class="object">
+        <div class="fit">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.XmXhTjWTSBl9BVK4l3ByaAHaHa?pid=Api&P=0&h=180" alt="">
+        </div>
+    </div>
+
+    <div class="filter">
+        <img class="img-1" src="https://tse2.mm.bing.net/th/id/OIP.Cr2V-InZ_TUTKT0FVsszjQHaHa?pid=Api&P=0&h=180" alt="">
+        <img class="img-2" src="https://tse1.mm.bing.net/th/id/OIP.7LXrWyef8_bA2OCA9hvl-QHaHa?pid=Api&P=0&h=180" alt="">
+        <img class="img-3" src="https://tse4.mm.bing.net/th/id/OIP.LqhJxi56CsRM4TsThnuzdAHaHa?pid=Api&P=0&h=180" alt="">
+    </div>
+
+</body>
+</head>
+
+</html>

@@ -1,0 +1,303 @@
+<html>
+<head>
+    <style>
+
+        div {
+            /* color: brown;
+             background-color: aqua; 
+            */    
+        }
+
+        /* class selector */
+        .red {
+            background-color: blueviolet;
+        }
+
+        /* id selector */
+        #green{
+            background-color: blanchedalmond;
+        }
+
+        /* child selector */
+        div > p {
+            color: black;
+            background-color: chartreuse;
+        }
+
+        /* Decendent selectors */
+        div p {
+            background-color: aliceblue;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Pseudo selector */
+
+        a:visited {
+            color: aquamarine;
+        }
+
+        a:link {
+            color: bisque;
+            /* this is use first time use link */
+        }
+
+        a:active {
+            background-color: blueviolet;
+        }
+
+        a:hover {
+            background-color: darkslategrey;
+        }
+
+        a:focus {
+            background: grey;
+            /* press and after color grey */
+        }
+
+        /* box */
+        .box {
+            background-color: rgb(183, 168, 6);
+        }
+
+        .box1 {
+            color: rgb(8, 8, 8);
+            padding: 10px;
+            margin: 5px;
+            border: 5px solid rgb(0, 0, 12);
+            height: 50px;
+            width: 260px;
+        }
+
+        .box2 {
+            color: rgb(10, 10, 10);
+            padding: 10px;
+            margin: 5px;
+            border: 5px solid rgb(0, 0, 12);
+            height: 50px;
+            width: 260px;
+        }
+
+        /* FONTS :-*/
+        h1 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: 1000;
+            font-style: italic;
+            font-size: 30px;
+            text-align: center;
+            background-color: rgb(174, 174, 239);
+
+            /*
+            letter-spacing: 50px;  -->it is use for spaces between letter 
+            */
+        }
+
+        h2 {
+            font-style: italic;
+            color: rgb(38, 19, 38);
+            text-decoration: underline;
+            text-decoration-color: blue;
+            text-decoration-style: wavy;
+            text-transform: uppercase;
+            /* text-transform: lowercase;  & capatalize */
+        }
+
+        /* Specificity position is important in specificity....*/
+        
+        /* Element selectors and pseudo-elements: 1 */
+        h3 {
+            color: aqua;
+        }
+
+        /* Class selectors, attribute selectors, and pseudo-classes: 1 + 10 1 is pseudo-element specificity */
+        h3.cred {
+            color: red;
+        }
+
+        /* Class selectors, attribute selectors, and pseudo-classes: 10  # a.harryclass.rohan-class[href]:hover --> 1+10+10+10+10 = 41*/
+        .green {
+            color: green;
+        }
+
+        .cblue {
+            color: rgb(50, 80, 5);
+        }
+
+        /* 22 */
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            box-sizing: border-box;
+            text-align: center;
+            border: 2px solid black;
+            margin: 23px auto;
+            width: 233px;
+            font-size: 1.3rem;
+        }
+
+        .box>div {
+            height: 50%;
+            color: black;
+            border: 2px solid blue;
+        }
+
+        .container {
+            background-color: cornflowerblue;
+            color: yellow;
+            width: 100vmin;
+        }
+
+        ::selection{
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .property {
+            color: rgb(12, 5, 5);
+            background-color: pink;
+            border: 2px solid rgb(127, 63, 4);
+            display: inline-block;               /*  -> This is use to multiple div print in one line  */
+            padding: 45px;
+            margin: 34px;
+        }
+
+        .shadow {
+            color: black;
+            padding: 65px;
+            margin: 25px;
+            border: 2px solid black;
+            box-shadow: 12px 9px 20px yellow;   /* box-shadow: x-offset y-offset blur spread color inset; */
+            text-shadow: 2px 2px 4px rgb(57, 3, 165);
+        }
+
+        .radius {
+            color: rgb(11, 12, 12);
+            padding: 25px;
+            margin: 20px;
+            border: 3px solid black;
+            border-radius: 35px;
+            /* this is use to curve the border */
+            text-shadow: 9px 9px 5px purple;
+        }
+
+        nav ul li {
+            list-style: devanagari;
+            list-style-type: "@ ";
+            background-color: yellowgreen;
+            margin: 10px;
+            text-align: center;
+            border: 3px solid black;
+            display: inline;
+            padding: 15px;
+        }
+
+        .overflow {
+            height: 5vw;
+            width: 32vw;
+            border: 2px solid black;
+            overflow: scroll;
+            overflow: auto;              /* if overflow do auto another not*/
+            text-shadow: 10px 10px 5px rgb(209, 5, 5);
+        }   
+
+    </style>
+
+
+<body style="background-color: darkgrey;">
+
+    <h1 style="color:brown; background-color:rgb(238, 227, 69)">This is Inline css</h1>
+    <div>
+        <ol>
+            <li>Inline css</li>
+            <li>Internal css</li>
+            <li>External css</li>
+        </ol>
+    </div>
+
+    <div class="red">
+        I am red
+        <p>I am paragraph in div </p>
+    </div>
+
+    <div>
+        <p>I am Decendent selector</p>
+    </div>
+
+    <div id="green">
+        I am green
+    </div>
+
+    <a href="https://www.google.com">Go to Google</a>
+    <a href="https://www.Telegram.com">Go to.Telegram</a>
+
+    <div class="box box1">i am a box</div>
+    <div class="box box2">i am a another box</div>
+
+    <div>
+        <h1> font</h1>
+        <h2>hello everyone how are you </h2>
+    </div>
+
+    <div>
+        <h3 class="cred cgreen cblue">This is speficity</h3>
+    </div>
+
+    <div class="box">
+        this is box
+    </div>
+    <div class="box">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem aperiam porro dolorem nam expedita sapiente
+        provident aliquam iusto nihil explicabo delectus, maiores quia possimus fugit adipisci illo. Optio, reiciendis
+        harum.
+
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti quo alias quaerat tenetur fuga ut
+            accusamus quas expedita nostrum officia, amet atque animi. Asperiores consequatur quaerat deserunt
+            distinctio modi sit laudantium at voluptate doloribus?
+        </div>
+    </div>
+
+    <div class="container">
+        This is container
+    </div>
+
+    <div class="property">
+        property css
+    </div>
+    <div class="property"> I am good boy </div>
+
+    <div class="shadow">
+        This is shadow
+    </div>
+
+    <div class="radius">
+        Good morning sir first of fall thank you sir for giving me this oprtunity
+    </div>
+
+    <nav>
+        <ul type="circle">
+            <li>About</li>
+            <li>Contact</li>
+            <li>Details</li>
+        </ul>
+    </nav>
+
+    <br>
+    <div class="overflow">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum earum quia sed tenetur vitae at cum
+        numquam, quod tempore animi reprehenderit officia doloremque inventore vel. Tempora, odit! Numquam provident
+        ullam corrupti, illum sint est fugiat veniam voluptates praesentium eum quo, impedit soluta magni vitae in,
+        libero optio culpa perspiciatis incidunt!
+    </div>
+
+</body>
+</head>
+
+</html>

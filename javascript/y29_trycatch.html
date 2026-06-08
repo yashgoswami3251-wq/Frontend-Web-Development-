@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trycatch</title>
+</head>
+<body>
+    <script>
+
+        let a = prompt("Enter first number :")
+        let b = prompt("Enter second number :")
+
+        if(isNaN(a) || isNaN(b)){ // Nan = not a number 
+            throw SyntaxError("Sorry this is not allowed")
+        }
+
+        let sum = parseInt(a) + parseInt(b)
+
+try{
+    console.log("The sum is :"+ sum*g) // output is error aa gaya bhai because g is not defind
+}catch(error){
+    console.log("Error aa gaya bhai")
+}
+    
+// finally mainly used to try return kari de and catch return kari didha pachhi not code process to next this condition to use finally in js
+
+function main(){
+    try{
+        console.log("The sum is :",sum)
+        return true
+    }catch(error){
+        console.log("Error in this code..")
+        return true
+    }
+    finally{
+        console.log("Finally  runed...") // in this code finally printed without finally not printed
+    }
+}
+main()
+
+</script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("images/bg3.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 70vh;
+    position: relative;
+}
+
+nav {
+    max-width: 60vw;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    height: 62px;
+}
+
+nav img {
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    opacity: 0.69;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+.btn {
+    padding: 3px 8px;
+    font-weight: 400;
+    background-color: rgba(248,243,243,0.021);
+    color: white;
+    border-radius: 4px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+}
+
+.btn-red {
+    background-color: red;  
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    font-weight: 400;
+}
+
+
+.hero {
+    font-family: 'Martel Sans', sans-serif;
+    display: flex;
+    color: white;
+    height: calc(100% - 62px);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+    padding: 0 30px;
+}
+
+.hero-buttons{
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    gap: 16px; 
+}
+
+.main input {
+    padding: 7px 101px 8px  14px;
+    font-weight: 900;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23,23,23,0.7);
+    border: 1px solid rgba(246,238,238,0.5);
+    color: white;
+}
+
+.hero> :first-child {
+    font-weight: 850;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 850;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: 550px;
+    unicode-bidi: isolate;
+    text-align: center;
+}
+
+.hero> :nth-child(4) {
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+    text-align: center;
+}
+
+.sepration {
+    height: 7px;
+    background-color: rgb(46, 44, 44);
+}
+
+.first{
+    padding: 7px;
+    display: flex;
+    justify-content: center;
+    max-width: 70vw; /* view port width 1vw = 1%,10px. */
+    margin: auto;
+    color: white;
+    justify-content: center;
+    align-items: center; /*pushes item to the middle top-to-bottom. */
+}
+
+@media screen and (max-width: 700px) {
+    .first{
+        flex-wrap: wrap;
+    }
+}
+
+.secImg{
+    position: relative;
+}
+
+.secImg img{
+    width: 555px;
+    position: relative;
+    z-index: 10;
+}
+
+.secImg video{
+    position: absolute;
+    top: 51px;
+    right: 0;   
+}
+
+
+
+
+
+section.first > div{
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}
+
+section.first > div :nth-child(1){
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+section.first > div :nth-child(2){
+    font-size: 22px;
+}
+
+
+.faq{
+    background-color: black;
+    color: white;
+    padding: 34px;
+    
+}
+
+.faq h2{
+    text-align: center;
+    font-size: 48px;
+}
+
+.faqbox{
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 24px;
+    margin: 6px auto;
+    max-width: 60vw;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.faqbox:hover{
+    background-color: #414141;
+}
+
+.name{
+    display: flex;
+    color: white;
+    justify-content: center; /* pushes item to the middle left-to-right.*/
+    font-size:20px;
+    font-style:inherit;
+}
+
+.yash{
+    padding: 25px;
+    display: flex;
+    justify-items: center;
+    gap: 8px;
+    justify-content: center;
+    height: 35px;
+}
+.yash input{
+    padding: 7px 101px 8px  14px;
+    font-weight: 900;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23,23,23,0.7);
+    border: 1px solid rgba(246,238,238,0.5);
+    color: white;
+    height: 45px;
+}
+
+.yash button{
+    height: 45px;
+}
+
+footer{
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+
+.questions{
+    padding: 34px 0;
+    color: rgb(108, 106, 106);
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
+@media screen and(max-width: 830px) {
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.footer a{
+    font-size: 14px;
+    color: rgb(108, 106, 106);
+    padding: 4px;
+    font-style: inherit;
+}
+
+.footer-item{
+    display: flex;
+    flex-direction: column;
+}
+
+.bts{
+    padding: 15px;
+}
+
+.bts button{
+    padding: 7px 101px 8px  14px;
+    font-weight: 900;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23,23,23,0.7);
+    border: 1px solid rgba(246,238,238,0.5);
+    color: white;
+    height: 35px;
+    width: 80px;
+    cursor: pointer;
+}

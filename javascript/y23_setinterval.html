@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    .container {
+        border: 2px solid black;
+        padding: 14px;
+        margin: 14px;
+    }
+
+    .childcontainer {
+        border: 2px solid black;
+        padding: 14px;
+        margin: 14px;
+    }
+
+    .child {
+        border: 2px solid black;
+        padding: 14px;
+        margin: 14px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="childcontainer">
+            <div class="child"></div>
+        </div>
+    </div>
+
+    <script>
+        function getrandomcolor() {
+            let value1 = Math.ceil(0 + Math.random() * 255); // Math.ceil = is use to ineteger num (a=0 + Math.random() * (a - b=255))
+            let value2 = Math.ceil(0 + Math.random() * 255);
+            let value3 = Math.ceil(0 + Math.random() * 255);
+            return `rgb(${value1},${value2},${value3})`
+        }
+
+       // setInterval(() => {
+      //      document.querySelector(".container").style.backgroundColor = getrandomcolor();
+      //  },3000);
+
+
+        // use only on time perform not continue  => use clearTimeout(1) to stop setTimeout()
+
+        let a = setTimeout(() => {
+            document.querySelector(".container").style.backgroundColor = getrandomcolor();
+        },3000);
+        console.log(a)
+
+    </script>
+</body>
+
+</html>
